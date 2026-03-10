@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asociación P.L.U.M.A.</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Courier+Prime:wght@400;700&family=Homemade+Apple&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo-container">
+        <img src="logo-pluma.png" alt="Pluma Logo" class="logo-img">
+      </div>
+
+      <div class="hamburger-menu" id="hamburger-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link">Inicio</a>
+        <a href="#news" class="nav-link">Noticias</a>
+        <a href="#projects" class="nav-link">Proyectos</a>
+        <a href="#about" class="nav-link">Nosotros</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-container">
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <h1 class="hero-question">
+          ¿Vas a leer la historia<br>
+          <span class="hero-accent">o a redactarla?</span>
+        </h1>
+
+        <div id="big-stamp" class="big-stamp">
+          <div class="big-stamp-circle">
+            <svg viewBox="0 0 200 200" class="stamp-svg">
+              <path id="curve" d="M 20, 100 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0" fill="none" />
+              <text width="200">
+                <textPath href="#curve" class="stamp-svg-text" startOffset="0%" textLength="500">
+                  ASOCIACION DE JOVENES • ASOCIACION DE JOVENES •
+                </textPath>
+              </text>
+            </svg>
+            <div class="inner-stamp">PLUMA</div>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeBN4gUVtYCbaF90lbfa1DfambhZ2AjYbnwMDxpjRyjWZ_1cw/viewform?usp=dialog"
+            target="_blank" rel="noopener noreferrer">
+            <button class="btn-vintage">Únete Ahora</button>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- NEWS SECTION -->
+    <section id="news" class="news-section">
+      <div class="container">
+        <h2 class="section-title">Edición Especial: Noticias</h2>
+
+        <div class="news-categories">
+          <button class="category-btn active" data-category="nacionales">Nacionales</button>
+          <button class="category-btn" data-category="internacionales">Internacionales</button>
+          <button class="category-btn" data-category="opinion">Opinión</button>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <div id="news-grid" class="news-grid">
+          <!-- Nacionales (Iniciadas por defecto) -->
+          <article class="news-card" data-category="nacionales">
+            <div class="news-image-wrapper">
+              <img src="https://placehold.co/600x400/0e2a47/fcfbf4?text=%20" alt="Reforma Educativa en Debate"
+                class="news-image">
+              <div class="photo-tape"></div>
+            </div>
+            <div class="news-content">
+              <div class="news-meta">ENE 05, 2026</div>
+              <h3 class="news-title">Reforma Educativa en Debate</h3>
+              <p class="news-excerpt">Nuevas propuestas llegan al congreso para modernizar el sistema.</p>
+              <a href="#" class="read-more">Leer más &rarr;</a>
+            </div>
+          </article>
+          <article class="news-card" data-category="nacionales">
+            <div class="news-image-wrapper">
+              <img src="https://placehold.co/600x400/8a3324/fcfbf4?text=%20" alt="Juventud y Política Local"
+                class="news-image">
+              <div class="photo-tape"></div>
+            </div>
+            <div class="news-content">
+              <div class="news-meta">DIC 20, 2025</div>
+              <h3 class="news-title">Juventud y Política Local</h3>
+              <p class="news-excerpt">El rol de los jóvenes en las decisiones municipales recientes.</p>
+              <a href="#" class="read-more">Leer más &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Internacionales -->
+          <article class="news-card hidden" data-category="internacionales">
+            <div class="news-image-wrapper">
+              <img src="https://placehold.co/600x400/2c4a6b/fcfbf4?text=%20" alt="Cumbre Climática Global"
+                class="news-image">
+              <div class="photo-tape"></div>
+            </div>
+            <div class="news-content">
+              <div class="news-meta">NOV 15, 2025</div>
+              <h3 class="news-title">Cumbre Climática Global</h3>
+              <p class="news-excerpt">Acuerdos históricos firmados por delegaciones de 50 países.</p>
+              <a href="#" class="read-more">Leer más &rarr;</a>
+            </div>
+          </article>
+          <article class="news-card hidden" data-category="internacionales">
+            <div class="news-image-wrapper">
+              <img src="https://placehold.co/600x400/0e2a47/fcfbf4?text=%20" alt="Nuevas Alianzas Comerciales"
+                class="news-image">
+              <div class="photo-tape"></div>
+            </div>
+            <div class="news-content">
+              <div class="news-meta">ENE 02, 2026</div>
+              <h3 class="news-title">Nuevas Alianzas Comerciales</h3>
+              <p class="news-excerpt">Impacto en la economía regional tras los últimos tratados.</p>
+              <a href="#" class="read-more">Leer más &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Opinión -->
+          <article class="news-card hidden" data-category="opinion">
+            <div class="news-image-wrapper">
+              <img src="https://placehold.co/600x400/8a3324/fcfbf4?text=%20" alt="¿Hacia dónde va la democracia?"
+                class="news-image">
+              <div class="photo-tape"></div>
+            </div>
+            <div class="news-content">
+              <div class="news-meta">ENE 04, 2026</div>
+              <h3 class="news-title">¿Hacia dónde va la democracia?</h3>
+              <p class="news-excerpt">Una reflexión sobre los desafíos del liderazgo moderno.</p>
+              <a href="#" class="read-more">Leer más &rarr;</a>
+            </div>
+          </article>
+          <article class="news-card hidden" data-category="opinion">
+            <div class="news-image-wrapper">
+              <img src="https://placehold.co/600x400/2c4a6b/fcfbf4?text=%20" alt="El Poder de la Palabra"
+                class="news-image">
+              <div class="photo-tape"></div>
+            </div>
+            <div class="news-content">
+              <div class="news-meta">DIC 10, 2025</div>
+              <h3 class="news-title">El Poder de la Palabra</h3>
+              <p class="news-excerpt">Por qué el debate sigue siendo la herramienta más poderosa.</p>
+              <a href="#" class="read-more">Leer más &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <h2 class="section-title">Archivos de Proyecto</h2>
+        <div class="dossier-container">
+          <div class="paper-clip"></div>
+
+          <div class="project-item">
+            <div class="project-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="project-content">
+              <span class="project-status">Próximamente</span>
+              <span class="project-year">2026</span>
+              <h3 class="project-title">Modelo Atenas</h3>
+              <p class="project-desc">Un exigente Modelo de Naciones Unidas donde los jóvenes debaten problemáticas
+                globales.</p>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="project-content">
+              <span class="project-status">EN PROCESO</span>
+              <span class="project-year">2026</span>
+              <h3 class="project-title">Modelo Atenas Universitario</h3>
+              <p class="project-desc">Un exigente Modelo de Naciones Unidas donde los jóvenes debaten problemáticas
+                globales.</p>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="project-content">
+              <span class="project-status">EN PROCESO</span>
+              <span class="project-year">2026</span>
+              <h3 class="project-title">Legislatura Juvenil</h3>
+              <p class="project-desc">Simulación parlamentaria de alto nivel donde los jóvenes debaten el futuro de la
+                democracia.</p>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="project-content">
+              <span class="project-status">EN PROCESO</span>
+              <span class="project-year">2026</span>
+              <h3 class="project-title">Olimpiadas de Debate</h3>
+              <p class="project-desc">Una experiencia para el ejercicio de la argumentación, donde se asigna un tema de
+                relevancia social o política y una posición determinada.</p>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="project-content">
+              <span class="project-status">EN PROCESO</span>
+              <span class="project-year">2026</span>
+              <h3 class="project-title">Foro Juvenil de Debate</h3>
+              <p class="project-desc">Un espacio recreativo y formativo diseñado para que las partes involucradas en la
+                discusión puedan exteriorizar e intercambiar perspectivas sobre un mismo tema.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <h2 class="section-title">Fundadores</h2>
+        <p class="about-intro">
+          Somos los escritores de nuestra propia historia. Una colección de mentes inquietas buscando transformar el
+          presente.
+        </p>
+
+        <div class="scrapbook-grid">
+          <div class="scrapbook-item">
+            <a href="https://www.linkedin.com/in/santiago-molina/" target="_blank" rel="noopener noreferrer">
+              <div class="polaroid">
+                <img src="https://placehold.co/400x400/0e2a47/fcfbf4?text=%20" alt="Santiago Molina"
+                  class="polaroid-img">
+                <div class="polaroid-caption">
+                  Santiago Molina <br>
+                  <span class="role">Presidente</span>
+                </div>
+              </div>
+              <div class="handwritten-note">
+                <span class="arrow-doodle">&larr;</span> Visionario.
+              </div>
+            </a>
+          </div>
+
+          <div class="scrapbook-item">
+            <a href="https://www.linkedin.com/in/antonella-a-catt%C3%A1neo-montes-a27629381/" target="_blank"
+              rel="noopener noreferrer">
+              <div class="polaroid">
+                <img src="https://placehold.co/400x400/8a3324/fcfbf4?text=%20" alt="Antonella A. Cattáneo Montes"
+                  class="polaroid-img">
+                <div class="polaroid-caption">
+                  Antonella A. Cattáneo <br>
+                  <span class="role">Vicepresidente</span>
+                </div>
+              </div>
+              <div class="handwritten-note">
+                <span class="arrow-doodle">&larr;</span> Estratega.
+              </div>
+            </a>
+          </div>
+
+          <div class="scrapbook-item">
+            <a href="https://www.linkedin.com/in/catalina-vitelli/" target="_blank" rel="noopener noreferrer">
+              <div class="polaroid">
+                <img src="https://placehold.co/400x400/2c4a6b/fcfbf4?text=%20" alt="Catalina Vitelli Herrera"
+                  class="polaroid-img">
+                <div class="polaroid-caption">
+                  Catalina Vitelli <br>
+                  <span class="role">Secretaria de RR.EE.</span>
+                </div>
+              </div>
+              <div class="handwritten-note">
+                <span class="arrow-doodle">&larr;</span> Diplomática.
+              </div>
+            </a>
+          </div>
+
+          <div class="scrapbook-item">
+            <a href="https://www.linkedin.com/in/bautista-ferrer-grundy/" target="_blank" rel="noopener noreferrer">
+              <div class="polaroid">
+                <img src="https://placehold.co/400x400/0e2a47/fcfbf4?text=%20" alt="Bautista J. Ferrer Grundy"
+                  class="polaroid-img">
+                <div class="polaroid-caption">
+                  Bautista J. Ferrer <br>
+                  <span class="role">Director de Comunicación</span>
+                </div>
+              </div>
+              <div class="handwritten-note">
+                <span class="arrow-doodle">&larr;</span> La voz.
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-title">Asociación P.L.U.M.A.</p>
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> - Todos los derechos reservados.<br>
+
+      <div class="footer-social">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+        </svg>
+        <a href="https://instagram.com/asociacion.pluma" target="_blank" rel="noopener noreferrer"
+          class="instagram-link">@asociacion.pluma</a>
+      </div>
+
+      <div class="footer-design">
+        <span class="design-label">Autoría Digital & Diseño Editorial</span><br>
+        <span class="author-name">P.L.U.M.A.</span>
+      </div>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
